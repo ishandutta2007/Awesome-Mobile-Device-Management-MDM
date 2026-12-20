@@ -60,72 +60,72 @@ The global **Mobile Device Management (MDM)** market is valued at approximately 
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Stars (descending). Click any star badge to view its stargazers.*
+*Sorted by GitHub_Stars (descending). Click any Stars_Badge to view its stargazers.*
 
-- **[osquery (`osquery/osquery`)](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
+- **[osquery (`osquery/osquery`)](https://github.com/osquery/osquery)** [![GitHub_Stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
   SQL-powered endpoint instrumentation, compliance auditing, and hardware/software inventory across macOS, Linux, Windows, and FreeBSD.
 
-- **[MeshCentral (`Ylianst/MeshCentral`)](https://github.com/Ylianst/MeshCentral)** [![GitHub stars](https://img.shields.io/github/stars/Ylianst/MeshCentral?style=social&color=white)](https://github.com/Ylianst/MeshCentral/stargazers)  
+- **[MeshCentral (`Ylianst/MeshCentral`)](https://github.com/Ylianst/MeshCentral)** [![GitHub_Stars](https://img.shields.io/github/stars/Ylianst/MeshCentral?style=social&color=white)](https://github.com/Ylianst/MeshCentral/stargazers)  
   Self-hosted open-source remote device management, remote desktop, terminal, and inventory platform supporting Linux, Windows, macOS, and Android endpoints.
 
-- **[Fleet (`fleetdm/fleet`)](https://github.com/fleetdm/fleet)** [![GitHub stars](https://img.shields.io/github/stars/fleetdm/fleet?style=social&color=white)](https://github.com/fleetdm/fleet/stargazers)  
+- **[Fleet (`fleetdm/fleet`)](https://github.com/fleetdm/fleet)** [![GitHub_Stars](https://img.shields.io/github/stars/fleetdm/fleet?style=social&color=white)](https://github.com/fleetdm/fleet/stargazers)  
   MIT-licensed open-source device management and security telemetry platform powered by osquery and NanoMDM supporting macOS, Linux, Windows, iOS, iPadOS, Android, and ChromeOS.
 
-- **[GLPI (`glpi-project/glpi`)](https://github.com/glpi-project/glpi)** [![GitHub stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
+- **[GLPI (`glpi-project/glpi`)](https://github.com/glpi-project/glpi)** [![GitHub_Stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
   Comprehensive open-source IT Asset Management (ITAM) and CMDB pairing with mobile and desktop inventory agents.
 
-- **[Tactical RMM (`amidaware/tacticalrmm`)](https://github.com/amidaware/tacticalrmm)** [![GitHub stars](https://img.shields.io/github/stars/amidaware/tacticalrmm?style=social&color=white)](https://github.com/amidaware/tacticalrmm/stargazers)  
+- **[Tactical RMM (`amidaware/tacticalrmm`)](https://github.com/amidaware/tacticalrmm)** [![GitHub_Stars](https://img.shields.io/github/stars/amidaware/tacticalrmm?style=social&color=white)](https://github.com/amidaware/tacticalrmm/stargazers)  
   Open-source remote monitoring & management (RMM) tool built with Django, Vue, and Golang for Windows, Linux, and macOS endpoints.
 
-- **[Munki (`munki/munki`)](https://github.com/munki/munki)** [![GitHub stars](https://img.shields.io/github/stars/munki/munki?style=social&color=white)](https://github.com/munki/munki/stargazers)  
+- **[Munki (`munki/munki`)](https://github.com/munki/munki)** [![GitHub_Stars](https://img.shields.io/github/stars/munki/munki?style=social&color=white)](https://github.com/munki/munki/stargazers)  
   Industry-standard open-source macOS managed software installation, self-service app catalog, and patch management system widely paired with open-source Apple MDMs.
 
-- **[MicroMDM (`micromdm/micromdm`)](https://github.com/micromdm/micromdm)** [![GitHub stars](https://img.shields.io/github/stars/micromdm/micromdm?style=social&color=white)](https://github.com/micromdm/micromdm/stargazers)  
+- **[MicroMDM (`micromdm/micromdm`)](https://github.com/micromdm/micromdm)** [![GitHub_Stars](https://img.shields.io/github/stars/micromdm/micromdm?style=social&color=white)](https://github.com/micromdm/micromdm/stargazers)  
   Foundational DevOps-friendly Go Apple MDM server (succeeded by the NanoMDM/NanoHUB suite).
 
-- **[Nudge (`macadmins/nudge`)](https://github.com/macadmins/nudge)** [![GitHub stars](https://img.shields.io/github/stars/macadmins/nudge?style=social&color=white)](https://github.com/macadmins/nudge/stargazers)  
+- **[Nudge (`macadmins/nudge`)](https://github.com/macadmins/nudge)** [![GitHub_Stars](https://img.shields.io/github/stars/macadmins/nudge?style=social&color=white)](https://github.com/macadmins/nudge/stargazers)  
   Open-source Swift utility encouraging and enforcing timely macOS operating system updates alongside MDM declarative update policies.
 
-- **[Santa (`northpolesec/santa`)](https://github.com/northpolesec/santa)** [![GitHub stars](https://img.shields.io/github/stars/northpolesec/santa?style=social&color=white)](https://github.com/northpolesec/santa/stargazers)  
+- **[Santa (`northpolesec/santa`)](https://github.com/northpolesec/santa)** [![GitHub_Stars](https://img.shields.io/github/stars/northpolesec/santa?style=social&color=white)](https://github.com/northpolesec/santa/stargazers)  
   Open-source binary authorization and execution control system for macOS managed via MDM configuration profiles to block untrusted software.
 
-- **[Zentral (`zentralopensource/zentral`)](https://github.com/zentralopensource/zentral)** [![GitHub stars](https://img.shields.io/github/stars/zentralopensource/zentral?style=social&color=white)](https://github.com/zentralopensource/zentral/stargazers)  
+- **[Zentral (`zentralopensource/zentral`)](https://github.com/zentralopensource/zentral)** [![GitHub_Stars](https://img.shields.io/github/stars/zentralopensource/zentral?style=social&color=white)](https://github.com/zentralopensource/zentral/stargazers)  
   Open-source event-driven Apple MDM and endpoint security orchestration platform built on Python/Django combining NanoMDM, osquery, Santa, and Munki.
 
-- **[NanoMDM (`micromdm/nanomdm`)](https://github.com/micromdm/nanomdm)** [![GitHub stars](https://img.shields.io/github/stars/micromdm/nanomdm?style=social&color=white)](https://github.com/micromdm/nanomdm/stargazers)  
+- **[NanoMDM (`micromdm/nanomdm`)](https://github.com/micromdm/nanomdm)** [![GitHub_Stars](https://img.shields.io/github/stars/micromdm/nanomdm?style=social&color=white)](https://github.com/micromdm/nanomdm/stargazers)  
   Minimalist, horizontally scalable open-source Apple MDM server and Go library supporting APNs push notifications, multi-tenancy, and MySQL/PostgreSQL backends.
 
-- **[Headwind MDM (`h-mdm/hmdm-server`)](https://github.com/h-mdm/hmdm-server)** [![GitHub stars](https://img.shields.io/github/stars/h-mdm/hmdm-server?style=social&color=white)](https://github.com/h-mdm/hmdm-server/stargazers)  
+- **[Headwind MDM (`h-mdm/hmdm-server`)](https://github.com/h-mdm/hmdm-server)** [![GitHub_Stars](https://img.shields.io/github/stars/h-mdm/hmdm-server?style=social&color=white)](https://github.com/h-mdm/hmdm-server/stargazers)  
   Apache-2.0 open-source Mobile Device Management server and Android kiosk launcher enabling silent APK installation, remote control, and corporate device lockdown.
 
-- **[SOFA (`macadmins/sofa`)](https://github.com/macadmins/sofa)** [![GitHub stars](https://img.shields.io/github/stars/macadmins/sofa?style=social&color=white)](https://github.com/macadmins/sofa/stargazers)  
+- **[SOFA (`macadmins/sofa`)](https://github.com/macadmins/sofa)** [![GitHub_Stars](https://img.shields.io/github/stars/macadmins/sofa?style=social&color=white)](https://github.com/macadmins/sofa/stargazers)  
   Open-source Simple Organized Feed for Apple Software Updates providing machine-readable JSON feeds of macOS/iOS security releases and CVEs for MDM compliance.
 
-- **[SCEP Server (`micromdm/scep`)](https://github.com/micromdm/scep)** [![GitHub stars](https://img.shields.io/github/stars/micromdm/scep?style=social&color=white)](https://github.com/micromdm/scep/stargazers)  
+- **[SCEP Server (`micromdm/scep`)](https://github.com/micromdm/scep)** [![GitHub_Stars](https://img.shields.io/github/stars/micromdm/scep?style=social&color=white)](https://github.com/micromdm/scep/stargazers)  
   Open-source Simple Certificate Enrollment Protocol (SCEP) server written in Go for issuing device identity certificates during MDM profile enrollment.
 
-- **[Commandment (`cmdmnt/commandment`)](https://github.com/cmdmnt/commandment)** [![GitHub stars](https://img.shields.io/github/stars/cmdmnt/commandment?style=social&color=white)](https://github.com/cmdmnt/commandment/stargazers)  
+- **[Commandment (`cmdmnt/commandment`)](https://github.com/cmdmnt/commandment)** [![GitHub_Stars](https://img.shields.io/github/stars/cmdmnt/commandment?style=social&color=white)](https://github.com/cmdmnt/commandment/stargazers)  
   Lightweight open-source Apple MDM server written in Python for managing iOS and macOS device enrollments and configuration profiles.
 
-- **[Awesome MDM Dev (`petarov/awesome-mdm-dev`)](https://github.com/petarov/awesome-mdm-dev)** [![GitHub stars](https://img.shields.io/github/stars/petarov/awesome-mdm-dev?style=social&color=white)](https://github.com/petarov/awesome-mdm-dev/stargazers)  
+- **[Awesome MDM Dev (`petarov/awesome-mdm-dev`)](https://github.com/petarov/awesome-mdm-dev)** [![GitHub_Stars](https://img.shields.io/github/stars/petarov/awesome-mdm-dev?style=social&color=white)](https://github.com/petarov/awesome-mdm-dev/stargazers)  
   Curated Apple/Android MDM protocol specifications, field device provisioning tools, and developer references for custom EMM builders.
 
-- **[Squirrel (`micromdm/squirrel`)](https://github.com/micromdm/squirrel)** [![GitHub stars](https://img.shields.io/github/stars/micromdm/squirrel?style=social&color=white)](https://github.com/micromdm/squirrel/stargazers)  
+- **[Squirrel (`micromdm/squirrel`)](https://github.com/micromdm/squirrel)** [![GitHub_Stars](https://img.shields.io/github/stars/micromdm/squirrel?style=social&color=white)](https://github.com/micromdm/squirrel/stargazers)  
   Minimalist Go HTTP server for hosting Munki software repositories.
 
-- **[Flyve MDM (`flyve-mdm/web-mdm-dashboard`)](https://github.com/flyve-mdm/web-mdm-dashboard)** [![GitHub stars](https://img.shields.io/github/stars/flyve-mdm/web-mdm-dashboard?style=social&color=white)](https://github.com/flyve-mdm/web-mdm-dashboard/stargazers)  
+- **[Flyve MDM (`flyve-mdm/web-mdm-dashboard`)](https://github.com/flyve-mdm/web-mdm-dashboard)** [![GitHub_Stars](https://img.shields.io/github/stars/flyve-mdm/web-mdm-dashboard?style=social&color=white)](https://github.com/flyve-mdm/web-mdm-dashboard/stargazers)  
   Open-source cross-platform mobile device management suite integrating with GLPI IT asset inventory for remote lock/wipe, app deployment, and policy enforcement.
 
-- **[NanoHUB (`micromdm/nanohub`)](https://github.com/micromdm/nanohub)** [![GitHub stars](https://img.shields.io/github/stars/micromdm/nanohub?style=social&color=white)](https://github.com/micromdm/nanohub/stargazers)  
+- **[NanoHUB (`micromdm/nanohub`)](https://github.com/micromdm/nanohub)** [![GitHub_Stars](https://img.shields.io/github/stars/micromdm/nanohub?style=social&color=white)](https://github.com/micromdm/nanohub/stargazers)  
   Modern Go library and reference server unifying NanoMDM, NanoCMD, and KMFDDM (Apple Declarative Device Management) into a single Apple MDM server.
 
-- **[NanoDEP (`micromdm/nanodep`)](https://github.com/micromdm/nanodep)** [![GitHub stars](https://img.shields.io/github/stars/micromdm/nanodep?style=social&color=white)](https://github.com/micromdm/nanodep/stargazers)  
+- **[NanoDEP (`micromdm/nanodep`)](https://github.com/micromdm/nanodep)** [![GitHub_Stars](https://img.shields.io/github/stars/micromdm/nanodep?style=social&color=white)](https://github.com/micromdm/nanodep/stargazers)  
   Open-source Go tools and libraries for integrating with Apple's Automated Device Enrollment (ADE / DEP) APIs for zero-touch out-of-box provisioning.
 
-- **[activeMDM (`abstractec/activeMDM`)](https://github.com/abstractec/activeMDM)** [![GitHub stars](https://img.shields.io/github/stars/abstractec/activeMDM?style=social&color=white)](https://github.com/abstractec/activeMDM/stargazers)  
+- **[activeMDM (`abstractec/activeMDM`)](https://github.com/abstractec/activeMDM)** [![GitHub_Stars](https://img.shields.io/github/stars/abstractec/activeMDM?style=social&color=white)](https://github.com/abstractec/activeMDM/stargazers)  
   Lightweight PHP/MongoDB open-source iOS and macOS MDM payload and APNs server.
 
-- **[VaanarSena (`dmdhrumilmistry/VaanarSena`)](https://github.com/dmdhrumilmistry/VaanarSena)** [![GitHub stars](https://img.shields.io/github/stars/dmdhrumilmistry/VaanarSena?style=social&color=white)](https://github.com/dmdhrumilmistry/VaanarSena/stargazers)  
+- **[VaanarSena (`dmdhrumilmistry/VaanarSena`)](https://github.com/dmdhrumilmistry/VaanarSena)** [![GitHub_Stars](https://img.shields.io/github/stars/dmdhrumilmistry/VaanarSena?style=social&color=white)](https://github.com/dmdhrumilmistry/VaanarSena/stargazers)  
   Apache-2.0 self-hosted cross-platform MDM server written in Go supporting native Apple MDM, Windows Policy CSP, Android Management API, and Linux agents with BYOD privacy enforcement.
 
 > 💡 **Frameworks for building custom systems**: Combine **Fleet** or **NanoHUB / NanoMDM** (for Apple MDM & DDM) with **Headwind MDM** (for Android kiosk/EMM), **SCEP Server**, **Munki + Nudge**, and **osquery** for a complete, zero-per-seat-fee unified endpoint management stack.
